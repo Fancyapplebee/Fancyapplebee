@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Fancyapplebee
 - 👀 I’m interested in programming
 - 🌱 I’m currently learning python
-- 📫 How to reach me andrew.fancyapplebee@gmail.com
+- 📫 How to reach me madelynlikesberries@gmail.com
 - ☕ Runs on coffee, but tea is good
 - 📖 Still a student
 <!---
